@@ -1,0 +1,17 @@
+
+pandas>=2.2
+pyarrow>=15.0
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+rapidfuzz>=3.9
+scikit-learn>=1.4
+pandera>=0.18
+# Optional, for better matching:
+duckdb>=1.0
+splink>=3.7
+# Optional DQ framework alternative:
+great-expectations>=0.18
+# dbt (optional; can be heavy)
+dbt-core>=1.7
+dbt-postgres>=1.7

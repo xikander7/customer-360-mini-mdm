@@ -1,0 +1,17 @@
+# Comparison rules
+comparisons:
+  - col: first_name
+    method: jaro_winkler
+    weight: 0.25
+  - col: last_name
+    method: jaro_winkler
+    weight: 0.25
+  - col: email
+    method: exact
+    weight: 0.35
+  - col: phone
+    method: exact_or_prefix
+    weight: 0.15
+thresholds:
+  match: 0.85
+  possible_match: 0.75

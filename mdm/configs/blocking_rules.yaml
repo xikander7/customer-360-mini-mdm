@@ -1,0 +1,8 @@
+# Blocking rules for Splink (or fallback) to reduce pair comparisons
+rules:
+  - type: exact
+    on: ["email"]
+  - type: exact
+    on: ["phone"]
+  - type: token
+    on: ["last_name"]

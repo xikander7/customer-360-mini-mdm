@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_customers
+    tests:
+      - not_null:
+          column_name: source_record_id
+  - name: golden_customers_current
+    columns:
+      - name: golden_customer_id
+        tests:
+          - not_null
+      - name: email
+        tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: email
+              where: "email IS NOT NULL"

@@ -1,0 +1,5 @@
+source_record_id,first_name,last_name,email,phone,address1,address2,city,state,postal_code,country_code,updated_at,is_email_verified,is_phone_verified
+A001,Jane,Doe,jane@example.com,555-0101,12 Elm St,,Chicago,IL,60601,US,2025-08-10T12:00:00,TRUE,TRUE
+A002,John,Smith,j.smith@example.com,555-0202,44 Pine Ave,Unit 3,Chicago,IL,60602,US,2025-08-14T09:30:00,FALSE,TRUE
+A003,Sarah,Khan,sarah.khan@example.com,555-0303,90 Oak Blvd,,Houston,TX,77001,US,2025-07-21T17:45:00,TRUE,FALSE
+A004,Alex,Rodriguez,arod@example.com,,1010 Lake Shore Dr,,Chicago,IL,60611,US,2025-08-25T08:10:00,FALSE,FALSE

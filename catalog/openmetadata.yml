@@ -1,0 +1,23 @@
+# Example OpenMetadata ingestion (adjust with your env)
+source:
+  type: postgres
+  serviceName: mdm-postgres
+  serviceConnection:
+    config:
+      type: Postgres
+      username: ${PGUSER:-mdm_user}
+      password: ${PGPASSWORD:-mdm_pass}
+      hostPort: ${PGHOST:-localhost}:${PGPORT:-5432}
+      database: ${PGDATABASE:-mdm}
+  sourceConfig:
+    config:
+      schemaFilterPattern:
+        includes:
+          - staging
+          - mdm
+sink:
+  type: metadata-rest
+  config: {}
+workflowConfig:
+  openMetadataServerConfig:
+    hostPort: http://localhost:8585/api

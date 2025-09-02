@@ -1,0 +1,14 @@
+name: 'customer360_mdm'
+version: '1.0.0'
+config-version: 2
+
+profile: 'customer360_mdm'
+
+models:
+  customer360_mdm:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: mdm
+      +materialized: view

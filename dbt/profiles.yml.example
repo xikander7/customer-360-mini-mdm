@@ -1,0 +1,13 @@
+# Copy this into ~/.dbt/profiles.yml (or set DBT_PROFILES_DIR)
+customer360_mdm:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: {{ env_var('PGHOST') | default('localhost') }}
+      user: {{ env_var('PGUSER') | default('mdm_user') }}
+      password: {{ env_var('PGPASSWORD') | default('mdm_pass') }}
+      dbname: {{ env_var('PGDATABASE') | default('mdm') }}
+      port: {{ env_var('PGPORT') | default(5432) }}
+      schema: public
+      threads: 4

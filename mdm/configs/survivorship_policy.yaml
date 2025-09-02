@@ -1,0 +1,23 @@
+# Survivorship and trust scoring
+system_priority:
+  - A
+  - B
+
+attribute_rules:
+  # prefer non-null; otherwise follow system priority; for email & phone also prefer verified
+  first_name: {prefer_non_null: true}
+  last_name:  {prefer_non_null: true}
+  email:      {prefer_non_null: true, prefer_verified: true}
+  phone:      {prefer_non_null: true, prefer_verified: true}
+  address1:   {prefer_non_null: true}
+  address2:   {prefer_non_null: true}
+  city:       {prefer_non_null: true}
+  state:      {prefer_non_null: true}
+  postal_code:{prefer_non_null: true}
+  country_code:{prefer_non_null: true}
+
+trust_weights:
+  freshness_days_half_life: 30    # recency decay
+  completeness: 0.4
+  verification: 0.3
+  system_priority: 0.3

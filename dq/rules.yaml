@@ -1,0 +1,15 @@
+checks:
+  - name: non_null_keys
+    type: not_null
+    columns: [golden_customer_id, version, valid_from, is_current]
+  - name: email_format
+    type: regex
+    column: email
+    pattern: "^[^@\s]+@[^@\s]+\.[^@\s]+$"
+    allow_null: true
+  - name: trust_score_range
+    type: between
+    column: trust_score
+    min: 0.0
+    max: 1.0
+    allow_null: true
